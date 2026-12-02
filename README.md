@@ -25,7 +25,7 @@ Design your own Japanese family crest (*kamon*) in the browser. Pick an outer fr
 
 ## Support
 
-Kamon Maker is free. If you enjoy it, you can support the work on [Ko-fi](https://ko-fi.com/monojapan), or watch [the mono Japan film on kamon](https://youtu.be/bn1kcLV0_m4).
+Kamon Maker is free. If you enjoy it, you can support the work on [Ko-fi](https://ko-fi.com/monojapan), or watch [the mono Japan film on kamon](https://youtu.be/bn1kcLV0_m4). Also from mono Japan: [IRO — the traditional colors of Japan](https://elkinostudio.github.io/iro/).
 
 ## Run locally
 
